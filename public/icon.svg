@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <!-- Outer titanium bezel rim gradient (high contrast on both light & dark menu bars) -->
+    <linearGradient id="bezelGrad" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#f2ecff" />
+      <stop offset="35%" stop-color="#a89bc4" />
+      <stop offset="70%" stop-color="#4e4964" />
+      <stop offset="100%" stop-color="#cfc4e8" />
+    </linearGradient>
+
+    <!-- Inner dark metallic channel -->
+    <linearGradient id="innerRimGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2c283e" />
+      <stop offset="100%" stop-color="#12111d" />
+    </linearGradient>
+
+    <!-- Deep obsidian dial face -->
+    <radialGradient id="dialGrad" cx="42%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#222036" />
+      <stop offset="65%" stop-color="#11111e" />
+      <stop offset="100%" stop-color="#090912" />
+    </radialGradient>
+
+    <!-- Signature Resplendent luminous violet-to-gold sweep -->
+    <linearGradient id="sweepGrad" x1="15%" y1="5%" x2="85%" y2="95%">
+      <stop offset="0%" stop-color="#9d74ff" />
+      <stop offset="45%" stop-color="#d285e8" />
+      <stop offset="100%" stop-color="#f6c453" />
+    </linearGradient>
+
+    <!-- Bright incandescent rim along the glowing sweep -->
+    <linearGradient id="sweepEdgeGrad" x1="20%" y1="0%" x2="90%" y2="100%">
+      <stop offset="0%" stop-color="#d8c2ff" />
+      <stop offset="100%" stop-color="#fff0b8" />
+    </linearGradient>
+
+    <!-- Brushed champagne gold pusher & hand -->
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff0bc" />
+      <stop offset="50%" stop-color="#f6c453" />
+      <stop offset="100%" stop-color="#b88428" />
+    </linearGradient>
+
+    <!-- Top crown titanium -->
+    <linearGradient id="crownGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7c7696" />
+      <stop offset="35%" stop-color="#e5dff5" />
+      <stop offset="68%" stop-color="#6c6684" />
+      <stop offset="100%" stop-color="#b2aacb" />
+    </linearGradient>
+  </defs>
+
+  <!-- Subtle dark halo stroke for light-menu-bar legibility + light edge for dark-menu-bar legibility -->
+  <!-- Top Stopwatch Crown (12 o'clock) -->
+  <g>
+    <!-- Crown stem -->
+    <rect x="234" y="64" width="44" height="36" rx="8" fill="#423d56" stroke="#100f1b" stroke-width="6" />
+    <!-- Crown cap -->
+    <rect x="206" y="22" width="100" height="50" rx="14" fill="url(#crownGrad)" stroke="#141322" stroke-width="10" />
+    <!-- Crisp knurling ticks -->
+    <line x1="234" y1="30" x2="234" y2="64" stroke="#2c283e" stroke-width="6" stroke-linecap="round" opacity="0.55" />
+    <line x1="256" y1="30" x2="256" y2="64" stroke="#2c283e" stroke-width="6" stroke-linecap="round" opacity="0.55" />
+    <line x1="278" y1="30" x2="278" y2="64" stroke="#2c283e" stroke-width="6" stroke-linecap="round" opacity="0.55" />
+  </g>
+
+  <!-- Angled Champagne-Gold Pusher (2 o'clock) -->
+  <g transform="translate(390, 134) rotate(38)">
+    <rect x="-18" y="-8" width="36" height="32" rx="6" fill="#9c7226" stroke="#141322" stroke-width="8" />
+    <rect x="-34" y="-36" width="68" height="38" rx="12" fill="url(#goldGrad)" stroke="#141322" stroke-width="10" />
+  </g>
+
+  <!-- Main Stopwatch Case (centered at 256, 286, outer radius 204) -->
+  <circle cx="256" cy="286" r="204" fill="#11101d" />
+  <circle cx="256" cy="286" r="196" fill="url(#bezelGrad)" />
+  <circle cx="256" cy="286" r="168" fill="url(#innerRimGrad)" />
+  <circle cx="256" cy="286" r="154" fill="url(#dialGrad)" />
+
+  <!-- Luminous Violet-to-Gold Active Timer Sweep (12:00 clockwise to 4:00 = 120 deg) -->
+  <!-- Center (256, 286), R=144: 12:00=(256, 142), 4:00=(256 + 144*sin(120°), 286 - 144*cos(120°)) = (380.7, 358) -->
+  <path
+    d="M 256 286 L 256 142 A 144 144 0 0 1 380.71 358 Z"
+    fill="url(#sweepGrad)"
+  />
+  <!-- Bright glowing outer arc on the sweep -->
+  <path
+    d="M 256 146 A 140 140 0 0 1 377.24 356"
+    fill="none"
+    stroke="url(#sweepEdgeGrad)"
+    stroke-width="10"
+    stroke-linecap="round"
+  />
+
+  <!-- Crisp Cardinal Hour Batons (bold for small-size menu bar clarity) -->
+  <!-- 12 o'clock double baton -->
+  <rect x="243" y="148" width="9" height="34" rx="4.5" fill="#f7f5ff" />
+  <rect x="260" y="148" width="9" height="34" rx="4.5" fill="#f7f5ff" />
+  <!-- 3 o'clock -->
+  <rect x="362" y="280" width="32" height="12" rx="6" fill="#fff4d2" />
+  <!-- 6 o'clock -->
+  <rect x="250" y="392" width="12" height="32" rx="6" fill="#d5d0e8" />
+  <!-- 9 o'clock -->
+  <rect x="118" y="280" width="32" height="12" rx="6" fill="#d5d0e8" />
+
+  <!-- Subtle diagonal sapphire glass highlight -->
+  <path
+    d="M 256 132 A 154 154 0 0 0 112 340 L 296 138 A 154 154 0 0 0 256 132 Z"
+    fill="#ffffff"
+    opacity="0.09"
+  />
+
+  <!-- Brushed Gold Stopwatch Hand pointing to 4:00 -->
+  <line
+    x1="256"
+    y1="286"
+    x2="375"
+    y2="355"
+    stroke="#141322"
+    stroke-width="24"
+    stroke-linecap="round"
+    opacity="0.45"
+  />
+  <line
+    x1="256"
+    y1="286"
+    x2="375"
+    y2="355"
+    stroke="url(#goldGrad)"
+    stroke-width="16"
+    stroke-linecap="round"
+  />
+
+  <!-- Center Champagne-Gold Pivot Jewel -->
+  <circle cx="256" cy="286" r="24" fill="#141322" opacity="0.5" />
+  <circle cx="256" cy="286" r="20" fill="url(#goldGrad)" stroke="#fff6d4" stroke-width="3" />
+</svg>
